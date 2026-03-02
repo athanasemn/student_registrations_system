@@ -1,0 +1,735 @@
+/* ===== style.css - Complete Modern Styling for Student Registration System ===== */
+:root {
+    --primary: #4361ee;
+    --primary-dark: #3a56d4;
+    --secondary: #06d6a0;
+    --danger: #ef476f;
+    --warning: #ffd166;
+    --dark: #2b2d42;
+    --light: #f8f9fa;
+    --gray: #6c757d;
+    --border: #dee2e6;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    --radius: 12px;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== GLOBAL COMPONENTS ===== */
+.message {
+    padding: 1rem 1.5rem;
+    border-radius: var(--radius);
+    background-color: var(--warning);
+    color: var(--dark);
+    font-weight: 500;
+    margin: 1rem auto;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    border-left: 4px solid #b8860b;
+}
+
+/* ===== HEADER & NAVIGATION (Home1.php) ===== */
+header {
+    background: white;
+    padding: 1rem 5%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 30px;
+    transition: var(--transition);
+}
+
+nav a:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* ===== HERO SECTION (Home1.php) ===== */
+.hero {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: white;
+    margin: 2rem 5%;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: var(--dark);
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--gray);
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    line-height: 1.6;
+}
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 0.5rem;
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(67, 97, 238, 0.3);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-secondary:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* ===== FEATURES SECTION (Home1.php) ===== */
+.section {
+    padding: 3rem 5%;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: var(--dark);
+    margin-bottom: 2rem;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-box {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    text-align: center;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.feature-box h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.feature-box p {
+    color: var(--gray);
+    line-height: 1.6;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: white;
+    color: var(--gray);
+    margin-top: auto;
+    border-top: 1px solid var(--border);
+}
+
+/* ===== LOGIN & REGISTER FORMS (login.php, register.php) ===== */
+.login-container,
+.register-container {
+    background: white;
+    max-width: 450px;
+    margin: 4rem auto;
+    padding: 2.5rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    width: 90%;
+}
+
+.login-container h2,
+.register-container h2 {
+    text-align: center;
+    color: var(--dark);
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 0.95rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: var(--transition);
+    background: white;
+    color: var(--dark);
+    -webkit-appearance: none;
+       -moz-appearance: none;
+            appearance: none;
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+    color: #9aa3b2;
+}
+
+.input-group select option {
+    background: white;
+    color: var(--dark);
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(67, 97, 238, 0.08);
+}
+
+/* Provide a subtle custom arrow for selects while keeping native accessibility */
+.input-group select {
+    background-image: linear-gradient(45deg, transparent 50%, var(--gray) 50%), linear-gradient(135deg, var(--gray) 50%, transparent 50%);
+    background-position: calc(100% - 18px) calc(50% - 6px), calc(100% - 13px) calc(50% - 6px);
+    background-size: 6px 6px, 6px 6px;
+    background-repeat: no-repeat;
+    padding-right: 2.5rem;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 1rem;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+button[type="submit"]:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.footer {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: var(--gray);
+}
+
+.footer a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== DASHBOARD LAYOUT (dashboard1.php) ===== */
+.topic {
+    background: white;
+    padding: 1rem 5%;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--dark);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.double {
+    display: flex;
+    min-height: calc(100vh - 70px);
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    width: 280px;
+    background: white;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.02);
+    border-right: 1px solid var(--border);
+}
+
+.top-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border-radius: 10px;
+}
+
+.top-left h2 {
+    color: var(--dark);
+    font-size: 1.4rem;
+}
+
+.middle-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.middle-left a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--gray);
+    transition: var(--transition);
+}
+
+.middle-left a:hover {
+    background: #f0f2f5;
+    color: var(--primary);
+}
+
+.middle-left a .icon img {
+    width: 22px;
+    height: 22px;
+    opacity: 0.7;
+    transition: var(--transition);
+}
+
+.middle-left a:hover .icon img {
+    opacity: 1;
+    filter: invert(34%) sepia(97%) saturate(1200%) hue-rotate(210deg);
+}
+
+.bottom-ln {
+    margin: 2rem 0 1rem;
+    border: 1px solid var(--border);
+}
+
+.bottom-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.prof-mg {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.prof-info h1 {
+    font-size: 1rem;
+    color: var(--dark);
+}
+
+.prof-info .role {
+    font-size: 0.85rem;
+    color: var(--gray);
+    font-weight: 400;
+}
+
+/* ===== MAIN CONTENT AREA ===== */
+.main {
+    flex: 1;
+    padding: 2rem;
+    background: #f8fafc;
+    overflow-y: auto;
+}
+
+/* ===== USERS TABLE PAGE ===== */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.top-info h1 {
+    color: var(--dark);
+    font-size: 2rem;
+}
+
+.top-info p {
+    color: var(--gray);
+}
+
+.top-add-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.top-add-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.top-add-btn a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.top-add-btn img {
+    width: 20px;
+    height: 20px;
+    filter: brightness(0) invert(1);
+}
+
+/* ===== TABLE STYLING ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+th {
+    background: var(--primary);
+    color: white;
+    font-weight: 600;
+    padding: 1rem;
+    text-align: left;
+}
+
+td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border);
+    color: var(--dark);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background: #f8f9ff;
+}
+
+.actions {
+    display: flex;
+    gap: 0.8rem;
+}
+
+.actions a {
+    display: inline-flex;
+    padding: 0.5rem;
+    border-radius: 6px;
+    transition: var(--transition);
+}
+
+.edit-btn {
+    background: #e3f2fd;
+}
+
+.delete-btn {
+    background: #ffebee;
+}
+
+.edit-btn:hover {
+    background: #bbdefb;
+}
+
+.delete-btn:hover {
+    background: #ffcdd2;
+}
+
+.actions img {
+    width: 18px;
+    height: 18px;
+}
+
+/* ===== ADD / EDIT USER FORM (add, edit pages) ===== */
+.add-container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    padding: 2.5rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.add-container h2 {
+    text-align: center;
+    color: var(--dark);
+    margin-bottom: 2rem;
+}
+
+/* ===== DASHBOARD OVERVIEW ===== */
+.main h1 {
+    color: var(--dark);
+    margin-bottom: 1rem;
+}
+
+.main h2 {
+    color: var(--gray);
+    font-weight: 400;
+    font-size: 1.3rem;
+}
+.message {
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+    font-weight: 500;
+}
+
+.message.success {
+    background: #d4edda;
+    color: #155724;
+    border-left: 4px solid #28a745;
+}
+
+.message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+}
+
+.stat-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    .double {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .main {
+        padding: 1.5rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .login-container,
+    .register-container,
+    .add-container {
+        padding: 1.5rem;
+    }
+}
+
+/* ===== DASHBOARD LAYOUT (custom for pages/dashboard.php) ===== */
+.container {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    padding: 2.5rem 5%;
+}
+
+.sidebar {
+    width: 260px;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar .logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--dark);
+    background: none;
+}
+
+.profile {
+    color: var(--gray);
+    font-size: 0.95rem;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 6px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: var(--dark);
+    padding: 10px 12px;
+    border-radius: 8px;
+    display: block;
+}
+
+.sidebar ul li a:hover {
+    background: rgba(67,97,238,0.06);
+    color: var(--primary);
+}
+
+.logout {
+    margin-top: auto;
+    display: inline-block;
+    color: var(--danger);
+    text-decoration: none;
+}
+
+.main-content {
+    flex: 1;
+    min-height: 60vh;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 14px 18px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+    margin-bottom: 18px;
+}
+
+.content {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+}
+
+@media (max-width: 900px) {
+    .container { padding: 1.5rem; gap: 12px; flex-direction: column; }
+    .sidebar { width: 100%; flex-direction: row; align-items: center; padding: 12px; gap: 16px; }
+    .sidebar ul { flex-direction: row; gap: 8px; }
+    .logout { margin-top: 0; }
+}
